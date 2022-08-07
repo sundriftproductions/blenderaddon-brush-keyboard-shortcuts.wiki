@@ -1,6 +1,6 @@
 # Introduction
 
-**brush-keyboard-shortcuts** is a Blender add-on that creates various labor-saving keyboard shortcuts for brushes.
+**brush_keyboard_shortcuts** is a Blender add-on that creates various labor-saving keyboard shortcuts for brushes.
 
 To run this, make a keyboard shortcut in Blender and put in one of the following commands: 
 * `wm.brush_keyboard_shortcuts_add_subtract_brush_blend` (for Texture Paint or Weight Paint mode)
