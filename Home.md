@@ -2,12 +2,12 @@
 
 **brush-keyboard-shortcuts** is a Blender add-on that creates various labor-saving keyboard shortcuts for brushes.
 
-To run this, make a keyboard shortcut and put in one of the following commands: 
+To run this, make a keyboard shortcut in Blender and put in one of the following commands: 
 * `wm.brush_keyboard_shortcuts_add_subtract_brush_blend` (for Texture Paint or Weight Paint mode)
 * `wm.brush_keyboard_shortcuts_toggle_brush_strength` (for Particle Edit, Texture Paint, or Weight Paint mode)
 * `wm.brush_keyboard_shortcuts_iterate_value_brush_strength` (for Weight Paint mode)
 
-If you want to call this manually from Python, use one of the following commands:
+If you want to call these shortcuts manually from Python, use one of the following commands:
 
 * `bpy.ops.wm.brush_keyboard_shortcuts_add_subtract_brush_blend()`
 * `bpy.ops.wm.brush_keyboard_shortcuts_toggle_brush_strength()`
